@@ -1,0 +1,48 @@
+const properties = [
+  {
+    id: 1,
+    name: "2 BHK Apartment",
+    location: "Chennai",
+    price: "₹30,00,000",
+    bedrooms: 2,
+    bathrooms: 2,
+    area: "1200 sq.ft",
+    type: "Apartment",
+    image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+  },
+  {
+    id: 2,
+    name: "Luxury Villa",
+    location: "Coimbatore",
+    price: "₹80,00,000",
+    bedrooms: 4,
+    bathrooms: 4,
+    area: "3000 sq.ft",
+    type: "Villa",
+    image: "https://images.unsplash.com/photo-1613977257363-707ba9348227",
+  },
+  {
+    id: 3,
+    name: "Beach House",
+    location: "Pondicherry",
+    price: "₹1,20,00,000",
+    bedrooms: 3,
+    bathrooms: 3,
+    area: "2500 sq.ft",
+    type: "Beach House",
+    image: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2",
+  },
+  {
+    id: 4,
+    name: "Farm House",
+    location: "Madurai",
+    price: "₹65,00,000",
+    bedrooms: 3,
+    bathrooms: 2,
+    area: "2200 sq.ft",
+    type: "Farm House",
+    image: "https://images.unsplash.com/photo-1448630360428-65456885c650",
+  },
+];
+
+export default properties;
